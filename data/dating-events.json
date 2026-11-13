@@ -2453,6 +2453,50 @@
         "eventOption": "闲逛一会。"
       }
     },
+    "161": {
+      "5": {
+        "charId": 161,
+        "eventId": 161301,
+        "branchTag": 1,
+        "landmarkId": 5,
+        "charName": "优叶",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地系",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161301",
+        "landmarkName": "洞窟",
+        "eventName": "原来是笨蛋",
+        "eventClue": "在洞窟的话，或许会发现些什么……",
+        "eventOption": "继续向最深处探索。"
+      },
+      "17": {
+        "charId": 161,
+        "eventId": 161302,
+        "branchTag": 1,
+        "landmarkId": 17,
+        "charName": "优叶",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地系",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161302",
+        "landmarkName": "温泉度假村",
+        "eventName": "敞开心扉",
+        "eventClue": "在温泉度假村的话，或许会发现些什么……",
+        "eventOption": "一起去泡温泉吧。"
+      }
+    },
     "162": {
       "18": {
         "charId": 162,
@@ -4950,6 +4994,50 @@
         "eventName": "By Your Side",
         "eventClue": "Visit Hot Spring Resort to unlock",
         "eventOption": "Wander around for a bit."
+      }
+    },
+    "161": {
+      "5": {
+        "charId": 161,
+        "eventId": 161301,
+        "branchTag": 1,
+        "landmarkId": 5,
+        "charName": "Leafia",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "Versatile",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "Terra",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161301",
+        "landmarkName": "The Cave",
+        "eventName": "Expert Goofball",
+        "eventClue": "Visit the Cave to unlock",
+        "eventOption": "Keep exploring deeper."
+      },
+      "17": {
+        "charId": 161,
+        "eventId": 161302,
+        "branchTag": 1,
+        "landmarkId": 17,
+        "charName": "Leafia",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "Versatile",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "Terra",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161302",
+        "landmarkName": "Hot Spring Resort",
+        "eventName": "Opening Up",
+        "eventClue": "Visit Hot Spring Resort to unlock",
+        "eventOption": "Let’s go soak in the hot springs."
       }
     },
     "162": {
@@ -7451,6 +7539,50 @@
         "eventOption": "少し散策してこよう。"
       }
     },
+    "161": {
+      "5": {
+        "charId": 161,
+        "eventId": 161301,
+        "branchTag": 1,
+        "landmarkId": 5,
+        "charName": "スグハ",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "バランサー",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地属性",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161301",
+        "landmarkName": "洞窟",
+        "eventName": "野外サバイバルの教え",
+        "eventClue": "洞窟でなにかが見つかるかもしれない……",
+        "eventOption": "さらに奥へ進もう。"
+      },
+      "17": {
+        "charId": 161,
+        "eventId": 161302,
+        "branchTag": 1,
+        "landmarkId": 17,
+        "charName": "スグハ",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "バランサー",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地属性",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161302",
+        "landmarkName": "温泉リゾート",
+        "eventName": "開放的な気分のままに",
+        "eventClue": "温泉リゾートでなにかが見つかるかもしれない……",
+        "eventOption": "一緒に温泉に入ろう。"
+      }
+    },
     "162": {
       "18": {
         "charId": 162,
@@ -9950,6 +10082,50 @@
         "eventOption": "함께 거닐자."
       }
     },
+    "161": {
+      "5": {
+        "charId": 161,
+        "eventId": 161301,
+        "branchTag": 1,
+        "landmarkId": 5,
+        "charName": "스구하",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "밸런스",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "땅 속성",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161301",
+        "landmarkName": "동굴",
+        "eventName": "알고 보니 바보",
+        "eventClue": "동굴에서 뭔가 특별한 일이 일어날지도 모른다…",
+        "eventOption": "가장 깊은 곳까지 탐험해 보자."
+      },
+      "17": {
+        "charId": 161,
+        "eventId": 161302,
+        "branchTag": 1,
+        "landmarkId": 17,
+        "charName": "스구하",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "밸런스",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "땅 속성",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161302",
+        "landmarkName": "온천 리조트",
+        "eventName": "마음을 열고",
+        "eventClue": "온천 리조트에서 뭔가 특별한 일이 일어날지도 모른다…",
+        "eventOption": "함께 온천을 가자."
+      }
+    },
     "162": {
       "18": {
         "charId": 162,
@@ -12447,6 +12623,50 @@
         "eventName": "在你身旁",
         "eventClue": "在溫泉渡假村或許會發現些什麼…",
         "eventOption": "閒逛一會。"
+      }
+    },
+    "161": {
+      "5": {
+        "charId": 161,
+        "eventId": 161301,
+        "branchTag": 1,
+        "landmarkId": 5,
+        "charName": "優葉",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地系",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161301",
+        "landmarkName": "洞窟",
+        "eventName": "原來是笨蛋",
+        "eventClue": "在洞窟或許會發現些什麼…",
+        "eventOption": "繼續向更深處探索。"
+      },
+      "17": {
+        "charId": 161,
+        "eventId": 161302,
+        "branchTag": 1,
+        "landmarkId": 17,
+        "charName": "優葉",
+        "charGrade": 5,
+        "enCharName": "Leafia",
+        "charColor": "#fbe0d3",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 3,
+        "charEET": "地系",
+        "charEETColor": "#a1673d",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_161302",
+        "landmarkName": "溫泉渡假村",
+        "eventName": "敞開心扉",
+        "eventClue": "在溫泉渡假村或許會發現些什麼…",
+        "eventOption": "一起去泡溫泉吧。"
       }
     },
     "162": {
