@@ -868,6 +868,50 @@
         "eventOption": "饿了，想去食堂。"
       }
     },
+    "121": {
+      "5": {
+        "charId": 121,
+        "eventId": 121301,
+        "branchTag": 2,
+        "landmarkId": 5,
+        "charName": "枫",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火系",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121301",
+        "landmarkName": "洞窟",
+        "eventName": "大人的饮料",
+        "eventClue": "在洞窟的话，或许会发现些什么……",
+        "eventOption": "不要深入了，原地休息休息吧。"
+      },
+      "7": {
+        "charId": 121,
+        "eventId": 121302,
+        "branchTag": 4,
+        "landmarkId": 7,
+        "charName": "枫",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火系",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121302",
+        "landmarkName": "集市",
+        "eventName": "细密的针脚",
+        "eventClue": "在集市的话，或许会发现些什么……",
+        "eventOption": "那一片还没有逛过。"
+      }
+    },
     "123": {
       "5": {
         "charId": 123,
@@ -3409,6 +3453,50 @@
         "eventName": "Faculty Cafeteria",
         "eventClue": "Visit the Academy to unlock",
         "eventOption": "Getting hungry. Gonna go to the cafeteria."
+      }
+    },
+    "121": {
+      "5": {
+        "charId": 121,
+        "eventId": 121301,
+        "branchTag": 2,
+        "landmarkId": 5,
+        "charName": "Kaede",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "Versatile",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "Ignis",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121301",
+        "landmarkName": "The Cave",
+        "eventName": "A Sip of Adulthood",
+        "eventClue": "Visit the Cave to unlock",
+        "eventOption": "Don't go any deeper. Stop here and take a rest."
+      },
+      "7": {
+        "charId": 121,
+        "eventId": 121302,
+        "branchTag": 4,
+        "landmarkId": 7,
+        "charName": "Kaede",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "Versatile",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "Ignis",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121302",
+        "landmarkName": "The Market",
+        "eventName": "Crossed Stitches",
+        "eventClue": "Visit the Market to unlock",
+        "eventOption": "Haven't been to that area yet."
       }
     },
     "123": {
@@ -5954,6 +6042,50 @@
         "eventOption": "お腹がすいた、食堂に行こう。"
       }
     },
+    "121": {
+      "5": {
+        "charId": 121,
+        "eventId": 121301,
+        "branchTag": 2,
+        "landmarkId": 5,
+        "charName": "カエデ",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "バランサー",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火属性",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121301",
+        "landmarkName": "洞窟",
+        "eventName": "大人の飲み物",
+        "eventClue": "洞窟でなにかが見つかるかもしれない……",
+        "eventOption": "深入りせず、ここで少し休もう。"
+      },
+      "7": {
+        "charId": 121,
+        "eventId": 121302,
+        "branchTag": 4,
+        "landmarkId": 7,
+        "charName": "カエデ",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "バランサー",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火属性",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121302",
+        "landmarkName": "マーケット",
+        "eventName": "細やかな編み目",
+        "eventClue": "マーケットでなにかが見つかるかもしれない……",
+        "eventOption": "あのあたりはまだ見てないな。"
+      }
+    },
     "123": {
       "5": {
         "charId": 123,
@@ -8497,6 +8629,50 @@
         "eventOption": "배가 고프다. 식당에 가고 싶다."
       }
     },
+    "121": {
+      "5": {
+        "charId": 121,
+        "eventId": 121301,
+        "branchTag": 2,
+        "landmarkId": 5,
+        "charName": "카에데",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "밸런스",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "불 속성",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121301",
+        "landmarkName": "동굴",
+        "eventName": "어른의 음료수",
+        "eventClue": "동굴이라면 뭔가를 발견할 수 있을지도 모른다……",
+        "eventOption": "너무 깊이 들어가지 말고, 여기에서 잠깐 쉬자."
+      },
+      "7": {
+        "charId": 121,
+        "eventId": 121302,
+        "branchTag": 4,
+        "landmarkId": 7,
+        "charName": "카에데",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "밸런스",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "불 속성",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121302",
+        "landmarkName": "시장",
+        "eventName": "촘촘한 바느질 자국",
+        "eventClue": "시장에 가면 어쩌면 뭔가를 발견할지도 모른다……",
+        "eventOption": "저곳은 아직 보지 않은 것 같다."
+      }
+    },
     "123": {
       "5": {
         "charId": 123,
@@ -11038,6 +11214,50 @@
         "eventName": "教師餐廳",
         "eventClue": "在學院或許會發現些什麼…",
         "eventOption": "餓了，想去餐廳。"
+      }
+    },
+    "121": {
+      "5": {
+        "charId": 121,
+        "eventId": 121301,
+        "branchTag": 2,
+        "landmarkId": 5,
+        "charName": "楓",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火系",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121301",
+        "landmarkName": "洞窟",
+        "eventName": "大人的飲料",
+        "eventClue": "在洞窟或許會發現些什麼…",
+        "eventOption": "不要深入了，原地休息休息吧。"
+      },
+      "7": {
+        "charId": 121,
+        "eventId": 121302,
+        "branchTag": 4,
+        "landmarkId": 7,
+        "charName": "楓",
+        "charGrade": 5,
+        "enCharName": "Kaede",
+        "charColor": "#f192c5",
+        "charJob": "均衡",
+        "charJobNum": 102,
+        "charEETNum": 2,
+        "charEET": "火系",
+        "charEETColor": "#ef522e",
+        "charTagColor": "#7d81e3",
+        "eventCg": "DatingSPCG_121302",
+        "landmarkName": "市集",
+        "eventName": "細密的針腳",
+        "eventClue": "在市集或許會發現些什麼…",
+        "eventOption": "那一片還沒有逛過。"
       }
     },
     "123": {
